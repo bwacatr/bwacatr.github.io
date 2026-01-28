@@ -1,0 +1,73 @@
+
+body
+{
+    color: bisque;
+    background-color: rgb(145, 71, 194);
+
+}
+.container
+{
+    overflow:hidden;
+}
+.scroll
+{
+    animation: 10s linear infinite slide;
+    background: url("bubbles.png") repeat-y;
+  height: 6000px;
+}
+
+@keyframes slide {
+    0%{
+            transform: translate3d(0, 0, 0);
+        }
+         
+
+    100%{
+            transform: translate3d(0, -2000px, 0);
+        }
+         
+        
+}
+
+.catpics
+{
+    position: absolute;
+    
+    animation: spin 1s linear alternate  , bounce 0.5s  linear  alternate;
+    
+    
+}
+
+@keyframes spin {
+    0%{
+            transform: rotate(0deg);
+
+        }
+         
+
+    100%{
+            transform: rotate(360deg);
+
+        }
+         
+        
+}
+
+@keyframes bounce {
+    0%{
+            transform: translateY(0px);
+
+        }
+         
+
+    50%{
+            transform: translateY(1000px);
+        }
+
+    100%{
+            transform: translateY(0px);
+        }
+         
+        
+}
+
